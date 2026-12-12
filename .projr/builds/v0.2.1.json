@@ -1,0 +1,136 @@
+{
+  "version": "v0.2.1",
+  "bump_component": "patch",
+  "author": "Miguel J. Rodo",
+  "timestamp": "2026-12-12T11:30:30Z",
+  "message": "Track the original score input and R source package in the same release",
+  "elapsed_seconds": 3.46021819114685,
+  "change_summary": null,
+  "yml": {
+    "directories": {
+      "cache": {
+        "path": "_tmp"
+      },
+      "raw-scores": {
+        "path": "raw-scores"
+      },
+      "data": {
+        "path": "data"
+      }
+    },
+    "remotes": {
+      "github": {
+        "release": {
+          "tag": "@git-tag"
+        }
+      }
+    },
+    "build": {
+      "git": {
+        "push": true,
+        "tag": true,
+        "add-untracked": false
+      },
+      "scripts": "data-raw/prepare.R",
+      "github": {
+        "release": {
+          "content": ["code", "package", "raw-scores"]
+        }
+      }
+    }
+  },
+  "profile": "default",
+  "quarto_profiles": {},
+  "renv_profile": null,
+  "interpreter_versions": {
+    "r": "4.6.2",
+    "r_child": "4.6.2",
+    "python": null
+  },
+  "python_environment": null,
+  "pipeline": {
+    "name": []
+  },
+  "destinations": {
+    "github": {
+      "release": {
+        "title": "v0.2.1",
+        "destination": "v0.2.1",
+        "repo": "SATVILab/DataTidyACSSinghania-release",
+        "prefix": null,
+        "transport": null
+      }
+    }
+  },
+  "raw_sources": [],
+  "system_resources": {
+    "os": "Linux 6.18.58.1-microsoft-standard-WSL2",
+    "os_version": "#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026",
+    "architecture": "x86_64",
+    "platform": "x86_64-pc-linux-gnu",
+    "cpu_cores": 22,
+    "memory": "15Gi",
+    "disk": "7.7G total, 2.3G available"
+  },
+  "session_info": {
+    "R.version": {
+      "platform": "x86_64-pc-linux-gnu",
+      "arch": "x86_64",
+      "os": "linux-gnu",
+      "system": "x86_64, linux-gnu",
+      "status": "",
+      "major": "4",
+      "minor": "6.2",
+      "year": "2026",
+      "month": "10",
+      "day": "29",
+      "svn rev": "90784",
+      "language": "R",
+      "version.string": "R version 4.6.2 (2026-10-29)",
+      "nickname": "Diversified Portfolio"
+    },
+    "platform": "x86_64-pc-linux-gnu",
+    "locale": "LC_CTYPE=C.UTF-8;LC_NUMERIC=C;LC_TIME=C.UTF-8;LC_COLLATE=C.UTF-8;LC_MONETARY=C.UTF-8;LC_MESSAGES=C.UTF-8;LC_PAPER=C.UTF-8;LC_NAME=C;LC_ADDRESS=C;LC_TELEPHONE=C;LC_MEASUREMENT=C.UTF-8;LC_IDENTIFICATION=C",
+    "tzone": "Africa/Johannesburg",
+    "tzcode_type": "system (glibc)",
+    "running": "Ubuntu 26.04.1 LTS",
+    "RNGkind": ["Mersenne-Twister", "Inversion", "Rejection"],
+    "basePkgs": ["stats", "graphics", "grDevices", "utils", "datasets", "methods", "base"],
+    "loadedOnly": {
+      "digest": "0.6.39",
+      "R6": "2.6.1",
+      "gh": "1.6.1",
+      "projr": "0.23.3",
+      "magrittr": "2.0.5",
+      "glue": "1.8.1",
+      "filelock": "1.0.3",
+      "ini": "0.3.1",
+      "tibble": "3.3.1",
+      "parallel": "4.6.2",
+      "pkgconfig": "2.0.3",
+      "lifecycle": "1.0.5",
+      "ps": "1.9.3",
+      "cli": "3.6.6",
+      "processx": "3.10.0",
+      "callr": "3.8.0",
+      "vctrs": "0.7.3",
+      "renv": "1.3.1",
+      "compiler": "4.6.2",
+      "rprojroot": "2.1.1",
+      "tools": "4.6.2",
+      "curl": "8.2.0",
+      "pillar": "1.11.1",
+      "yaml": "2.3.12",
+      "otel": "0.3.0",
+      "rlang": "1.3.0",
+      "jsonlite": "2.0.0",
+      "fs": "1.6.4",
+      "uuid": "1.2-2"
+    },
+    "matprod": "default",
+    "BLAS": "/usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3",
+    "LAPACK": "/usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so",
+    "LA_version": "3.12.0",
+    "otherPkgs": []
+  }
+}
