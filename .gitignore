@@ -1,0 +1,27 @@
+/raw-scores/
+/_tmp/
+.Rhistory
+.RData
+.Rproj.user
+# Start of projr section: do not edit by hand (update with projr_ignore_auto())
+/_tmp/**
+/raw-scores/**
+
+/.projr/manifests/.versions.lock
+/.projr/build.lock
+/.projr/publication-recovery/
+/.projr/recovery/
+/.projr/pending-publications/
+/.projr/logs/**
+/.projr/source/**
+/.projr/stages/
+/.projr/v*/
+/.projr/dev/
+/.projr/build.unlock.lock
+.Renviron
+.env
+.env.local
+.httr-oauth
+_environment.local
+.projr-source-*/
+# End of projr section

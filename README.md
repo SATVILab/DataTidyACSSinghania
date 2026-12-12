@@ -61,3 +61,28 @@ scoring code or the parameter settings. The following references document the sc
 
 Use `citation("DataTidyACSSinghania")` for the package reference.
 Contact the maintainer about reuse permissions.
+
+## Rebuild from a tracked release
+
+Starting with v0.2.1, SATVILab/projr publishes the source package and the
+original input together. The Git tag identifies the preparation script.
+The release's `projr.zip` records the build history and file hashes.
+
+From a fresh checkout of v0.2.1, with SATVILab/projr (tested with 0.23.3),
+tibble and digest installed, run the following from the repository root.
+
+```r
+projr::projr_get_github(
+  repo = "SATVILab/DataTidyACSSinghania-release",
+  tag = "v0.2.1", label = "raw-scores", out = "."
+)
+projr::projr_build_dev(project = getwd())
+```
+
+This restores the input into `raw-scores/` and runs `data-raw/prepare.R`.
+The build checks the input SHA-256 before reading it. The raw directory
+stays out of the installed package and Git history.
+
+Maintainers publish a patch from a clean, up-to-date main branch with
+`projr::projr_build_patch(project = getwd(), msg = "Describe the change")`.
+The configured build pushes the commit and tag and publishes the assets.

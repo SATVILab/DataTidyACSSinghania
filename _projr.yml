@@ -1,0 +1,20 @@
+directories:
+  cache:
+    path: _tmp
+  raw-scores:
+    path: raw-scores
+  data:
+    path: data
+build:
+  git:
+    push: true
+    tag: true
+    add-untracked: false
+  scripts: [data-raw/prepare.R]
+  dest:
+    release:
+      content: [code, package, raw-scores]
+remotes:
+  github:
+    release:
+      tag: "@git-tag"

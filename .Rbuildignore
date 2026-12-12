@@ -1,0 +1,21 @@
+^raw-scores$
+^data-raw$
+^_projr\.yml$
+^_tmp$
+^\.projr$
+^VERSION$
+^README\.md$
+# Start of projr section: do not edit by hand (update with projr_ignore_auto())
+^_tmp(/|$)
+^raw-scores(/|$)
+
+^_projr\.yml$
+^\.projr/
+^\.projr$
+^\.Renviron$
+^\.env$
+^\.env\.local$
+^\.httr-oauth$
+^_environment\.local$
+^(.*/)?\.projr-source-[^/]*(/|$)
+# End of projr section
