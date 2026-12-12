@@ -1,0 +1,16 @@
+Package: DataTidyACSSinghania
+Type: Package
+Title: Singhania Signature Scores for Adolescent Cohort Study Visits
+Version: 0.2.0
+Authors@R: person("Miguel J.", "Rodo", email = "miguel.rodo@uct.ac.za",
+        role = c("aut", "cre"), comment = c(ORCID =
+        "0000-0002-2036-4878"))
+Description: Provides three precomputed scores for the Singhania
+        20-gene signature at 321 scheduled visits in the Adolescent
+        Cohort Study. Coded participant and visit keys correspond to
+        'DataTidyACSClinical'.
+License: file LICENSE
+Encoding: UTF-8
+LazyData: true
+LazyDataCompression: xz
+Depends: R (>= 3.5.0)
