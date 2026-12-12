@@ -42,10 +42,14 @@ The scores retain their supplied values and original package names.
 
 ## Provenance and citation
 
-The earliest source we could verify is a precomputed score file added to
-the ACS package in September 2021. We could not verify a public copy of
-that exact file, its original scoring code or the parameter settings.
-The following references document the scientific context.
+The [v0.2.0 release](https://github.com/SATVILab/DataTidyACSSinghania-release/releases/tag/v0.2.0)
+includes the original 2021 score file and a preparation script. Download
+`singhania20scores.RData` and `prepare.R` together, install `tibble` and run
+`Rscript prepare.R` in their directory. The script omits one DIC record
+from the 322 input rows and writes `data_tidy_singhania.rda`.
+
+We could not verify an earlier public copy of the input, the original
+scoring code or the parameter settings. The following references document the scientific context.
 
 - [Singhania et al. (2018)](https://doi.org/10.1038/s41467-018-04579-w)
   describe the 20-gene signature in Figure 6 of *A modular transcriptional
