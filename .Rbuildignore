@@ -19,3 +19,5 @@
 ^_environment\.local$
 ^(.*/)?\.projr-source-[^/]*(/|$)
 # End of projr section
+^AGENTS\.md$
+^\.agents$
