@@ -2,7 +2,7 @@ name: Package check
 on:
   pull_request:
   push:
-    branches: [main, flowsom, data-tidy-2026-november, report-2026-november]
+    branches: [main]
 permissions:
   contents: read
 jobs:
