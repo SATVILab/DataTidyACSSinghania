@@ -42,7 +42,7 @@ The scores retain their supplied values and original package names.
 
 ## Provenance and citation
 
-The [v0.2.0 release](https://github.com/SATVILab/DataTidyACSSinghania-release/releases/tag/v0.2.0)
+The [v0.2.0 release](https://github.com/SATVILab/DataTidyACSSinghania/releases/tag/v0.2.0)
 includes the original 2021 score file and a preparation script. Download
 `singhania20scores.RData` and `prepare.R` together, install `tibble` and run
 `Rscript prepare.R` in their directory. The script omits one DIC record
@@ -72,7 +72,7 @@ tibble and digest installed, run the following from the repository root.
 
 ```r
 projr::projr_get_github(
-  repo = "SATVILab/DataTidyACSSinghania-release",
+  repo = "SATVILab/DataTidyACSSinghania",
   tag = "v0.2.1", label = "raw-scores", out = "."
 )
 projr::projr_build_dev(project = getwd())
