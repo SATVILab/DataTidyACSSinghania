@@ -90,9 +90,12 @@ The configured build pushes the commit and tag and publishes the assets.
 
 We thank the University of Cape Town, Mark Hatherill and Thomas J. Scriba for their contributions.
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) applies to the original packaging code and documentation.
-The supplied Singhania scores and their source files are excluded.
-Contact the maintainer about data reuse and redistribution.
+The package authors organise the supplied precomputed Singhania scores for use in R.
+They claim no ownership of the underlying data.
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the original packaging code and documentation only.
+The data and source files retain their existing terms.
+Contact the maintainer for information about data reuse and redistribution.
 
 ## Development
 
