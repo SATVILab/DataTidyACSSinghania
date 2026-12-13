@@ -60,7 +60,6 @@ scoring code or the parameter settings. The following references document the sc
   provides related study data.
 
 Use `citation("DataTidyACSSinghania")` for the package reference.
-Contact the maintainer about reuse permissions.
 
 ## Rebuild from a tracked release
 
@@ -86,6 +85,14 @@ stays out of the installed package and Git history.
 Maintainers publish a patch from a clean, up-to-date main branch with
 `projr::projr_build_patch(project = getwd(), msg = "Describe the change")`.
 The configured build pushes the commit and tag and publishes the assets.
+
+## Licence and acknowledgements
+
+We thank the University of Cape Town, Mark Hatherill and Thomas J. Scriba for their contributions.
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) applies to the original packaging code and documentation.
+The supplied Singhania scores and their source files are excluded.
+Contact the maintainer about data reuse and redistribution.
 
 ## Development
 
