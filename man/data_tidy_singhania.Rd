@@ -29,3 +29,7 @@ names(data_tidy_singhania)
 anyDuplicated(data_tidy_singhania[c("SubjectID", "VisitType")])
 }
 \keyword{datasets}
+\section{Data attribution}{The package authors organise the supplied precomputed Singhania scores for use in R.
+They claim no ownership of the underlying data.
+CC BY 4.0 covers the original packaging code and documentation only.
+The data and source files retain their existing terms.}

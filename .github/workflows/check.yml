@@ -1,0 +1,22 @@
+name: Package check
+on:
+  pull_request:
+  push:
+    branches: [main, flowsom, data-tidy-2026-november, report-2026-november]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      R_PROFILE_USER: /dev/null
+      R_ENVIRON_USER: /dev/null
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - run: R CMD build --no-build-vignettes .
+      - run: R CMD check --no-manual --no-vignettes *.tar.gz

@@ -1,2 +1,6 @@
-No open licence was supplied with the score table. Please contact the
-package maintainer about permissions for reuse or redistribution.
+The package authors organise the supplied precomputed Singhania scores for use in R.
+They claim no ownership of the underlying data.
+
+CC BY 4.0 covers the original packaging code and documentation only.
+The data and source files retain their existing terms.
+Contact the maintainer for information about data reuse and redistribution.

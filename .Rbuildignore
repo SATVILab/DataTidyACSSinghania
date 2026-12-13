@@ -21,3 +21,6 @@
 # End of projr section
 ^AGENTS\.md$
 ^\.agents$
+
+# Keep analysis inputs, local profiles and generated reports out of package archives.
+^(?!DESCRIPTION$|NAMESPACE$|LICENSE$|LICENCE$|R$|man$|tests$|data$|inst$)[^/]+$

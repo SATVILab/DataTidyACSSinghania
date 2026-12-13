@@ -42,7 +42,7 @@ The scores retain their supplied values and original package names.
 
 ## Provenance and citation
 
-The [v0.2.0 release](https://github.com/SATVILab/DataTidyACSSinghania-release/releases/tag/v0.2.0)
+The [v0.2.0 release](https://github.com/SATVILab/DataTidyACSSinghania/releases/tag/v0.2.0)
 includes the original 2021 score file and a preparation script. Download
 `singhania20scores.RData` and `prepare.R` together, install `tibble` and run
 `Rscript prepare.R` in their directory. The script omits one DIC record
@@ -60,7 +60,6 @@ scoring code or the parameter settings. The following references document the sc
   provides related study data.
 
 Use `citation("DataTidyACSSinghania")` for the package reference.
-Contact the maintainer about reuse permissions.
 
 ## Rebuild from a tracked release
 
@@ -73,7 +72,7 @@ tibble and digest installed, run the following from the repository root.
 
 ```r
 projr::projr_get_github(
-  repo = "SATVILab/DataTidyACSSinghania-release",
+  repo = "SATVILab/DataTidyACSSinghania",
   tag = "v0.2.1", label = "raw-scores", out = "."
 )
 projr::projr_build_dev(project = getwd())
@@ -86,3 +85,18 @@ stays out of the installed package and Git history.
 Maintainers publish a patch from a clean, up-to-date main branch with
 `projr::projr_build_patch(project = getwd(), msg = "Describe the change")`.
 The configured build pushes the commit and tag and publishes the assets.
+
+## Licence and acknowledgements
+
+We thank the University of Cape Town, Mark Hatherill and Thomas J. Scriba for their contributions.
+
+The package authors organise the supplied precomputed Singhania scores for use in R.
+They claim no ownership of the underlying data.
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the original packaging code and documentation only.
+The data and source files retain their existing terms.
+Contact the maintainer for information about data reuse and redistribution.
+
+## Development
+
+Open the repository in a devcontainer using `ghcr.io/miguelrodo/devcontainers-main:v1.18.0`. Use a separate library for this package and its analysis dependencies.
