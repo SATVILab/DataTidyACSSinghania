@@ -86,3 +86,7 @@ stays out of the installed package and Git history.
 Maintainers publish a patch from a clean, up-to-date main branch with
 `projr::projr_build_patch(project = getwd(), msg = "Describe the change")`.
 The configured build pushes the commit and tag and publishes the assets.
+
+## Development
+
+Open the repository in a devcontainer using `ghcr.io/miguelrodo/devcontainers-main:v1.18.0`. Use a separate library for this package and its analysis dependencies.
